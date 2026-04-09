@@ -209,10 +209,3 @@ Training large language models with GRPO is computationally intensive. Ensure ac
 * Schulman et al., 2017. *Proximal Policy Optimization Algorithms*
 * OpenAI, 2022. *Training language models to follow instructions with human feedback*
 * Recent work on process supervision and reasoning in LLMs, including DeepSeek and related architectures
-
----
-
-## Repository
-
-* GitHub: `AnubhavKarki`
-* Repository: `GRPO-FFT-deepseek-7b-Base`
